@@ -1,0 +1,12 @@
+{"level":"info","message":"Application started"}
+{"level":"info","message":"LOGIN ATTEMPT: alice [IP: ::ffff:127.0.0.1]"}
+{"level":"warn","message":"LOGIN FAILED Invalid Username or Password: alice [IP: ::ffff:127.0.0.1]"}
+{"level":"info","message":"LOGIN ATTEMPT: furqan19722@gmail.com [IP: ::ffff:127.0.0.1]"}
+{"level":"warn","message":"LOGIN FAILED Invalid Username or Password: furqan19722@gmail.com [IP: ::ffff:127.0.0.1]"}
+{"level":"info","message":"LOGIN ATTEMPT: bob [IP: ::ffff:127.0.0.1]"}
+{"level":"warn","message":"LOGIN FAILED Invalid Username or Password: bob [IP: ::ffff:127.0.0.1]"}
+{"level":"info","message":"LOGIN ATTEMPT: bob [IP: ::ffff:127.0.0.1]"}
+{"level":"warn","message":"LOGIN FAILED Invalid Username or Password: bob [IP: ::ffff:127.0.0.1]"}
+{"level":"info","message":"LOGIN ATTEMPT: admin [IP: ::1]"}
+{"level":"info","message":"LOGIN SUCCESS: admin (ID: 1) [IP: ::1]"}
+{"level":"info","message":"User logged out"}

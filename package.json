@@ -1,0 +1,36 @@
+{
+  "name": "vulnerable-banking-app",
+  "version": "1.0.0",
+  "description": "Intentionally vulnerable banking app for cybersecurity training (Phase 1).",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.6",
+    "csurf": "^1.11.0",
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "sqlite3": "^5.1.6",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "comments": {
+    "future_security_packages": [
+      "bcrypt         - Password hashing (Phase 2)",
+      "jsonwebtoken   - JWT-based auth (Phase 2)",
+      "helmet         - Security headers (Phase 2)",
+      "validator      - Input validation (Phase 2)",
+      "winston        - Proper logging (Phase 2)",
+      "express-rate-limit - Rate limiting (Phase 2)"
+    ]
+  }
+}
